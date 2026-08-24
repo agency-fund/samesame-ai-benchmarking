@@ -18,6 +18,11 @@ This repository provides a standardized framework for benchmarking Large Languag
     `GEMINI_API_KEY=your_key_here`
     `ANTHROPIC_API_KEY=your_key_here`
 
+    Alternatively, instead of using `GEMINI_API_KEY`, you may use Google's recommended
+    [ADC](https://docs.cloud.google.com/docs/authentication/application-default-credentials) to
+    authenticate, by setting a `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION`, and optionally your
+    `GOOGLE_APPLICATION_CREDENTIALS` if not in a default location.
+
 ### 🚀 Running the Benchmark
 You can evaluate different models by changing the --provider and --model flags. Use a fast, low-cost model as the --judge-model to save on API costs.
 1. **Google Gemini** (Recommended)
